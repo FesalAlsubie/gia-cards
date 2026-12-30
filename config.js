@@ -1,4 +1,4 @@
-// Words of the members' page. Save this file and the page takes the new words by itself in a few seconds.
+// Words of the members' page. After a change: save this file, then double-click UPDATE_ONLINE_PAGE.cmd. The online page has the new words about a minute later.
 // lines = the sentences to choose from. post = how the post starts with that sentence. own: false hides "write your own sentence".
 window.GIA = {
   mode: 'member', file: 'GIA_Member', own: true,
